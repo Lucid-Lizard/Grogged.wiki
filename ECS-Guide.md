@@ -23,7 +23,7 @@ The `EntityManager` class handles the creation of entities and the management of
 - **`int CreateEntity<T>()`**  
   Creates a new entity using a specified `Prefab`.  
   **Parameters:**  
-  - `T`: A subclass of `Prefab`.  
+  - `T`: The type of `Prefab` created.  
   **Returns:**  
   - `int`: The unique ID of the created entity.
 
